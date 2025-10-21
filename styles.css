@@ -1,0 +1,234 @@
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css');
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css');
+.space {
+  height: 1px;
+  background-color: rgba(173, 173, 173, 0.199);
+  width: 100%;
+}
+
+* {
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1F2937;
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  height: auto;
+  max-width: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.container header {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  width: 88%;
+  margin: 30px 0 0 0;
+  color: whitesmoke;
+}
+
+#moon_icon {
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+#moon_icon:hover {
+  transform: translateY(-4px);
+  color: rgb(201, 201, 201);
+}
+
+.container .perfil {
+  height: 200px;
+  width: 98%;
+  color: white;
+  margin: 12px 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px;
+}
+
+.perfil_img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 164px;
+  height: 156px;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 8px solid #161E2D;
+  background-color: #2B3444;
+  overflow: hidden;
+}
+
+.img_inner {
+  width: 100%;
+  height: 100%;
+  background-image: url(./avatarsinbg.png);
+  background-position: center;
+  background-size: cover;
+  transition: 0.5s ease all;
+}
+
+.img_inner:hover {
+  transform: scale(1.1);
+  background-color: whitesmoke;
+}
+
+.perfil_text {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  flex-direction: column;
+  text-align: left;
+  width: 500px;
+}
+
+.perfil_text h1 {
+    font-size: 2.4rem;
+}
+
+.perfil_text h1,
+.perfil_text p,
+.perfil_text .perfil_btn {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  width: 100%;
+  margin: 4px;
+}
+
+.perfil_text button {
+  height: 42px;
+  padding: 6px 20px;
+  margin-top: 2px;
+  background-color: #00586e;
+  border: 0;
+  color: whitesmoke;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  transition: 0.5s all ease;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  cursor: pointer;
+}
+
+.perfil_text button:hover {
+  background-color: #003542;
+  transform: translateY(-2px);
+}
+
+#perfil_empleo_icon {
+  margin-top: 3.5px;
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+/* ----------------------------- */
+/* 📱 RESPONSIVE DESIGN */
+/* ----------------------------- */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  .container {
+    max-width: 90%;
+  }
+
+  .container .perfil {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .perfil_img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .perfil_text {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .perfil_text h1, 
+  .perfil_text p, 
+  .perfil_text .perfil_btn {
+    justify-content: center;
+  }
+
+  .perfil_text button {
+    margin-top: 10px;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  .perfil_img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .perfil_text h1 {
+    font-size: 1.4rem;
+  }
+
+  .perfil_text p {
+    font-size: 0.9rem;
+  }
+
+  .perfil_text button {
+    font-size: 0.9rem;
+    padding: 6px 16px;
+  }
+
+  #moon_icon {
+    font-size: 1.3rem;
+  }
+}
+
+.about {
+    color: whitesmoke;
+}
+
+.about_tittle {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin: 20px 0px 0px 0px;
+    margin-bottom: -10px;
+}
+
+.platzi a {
+    color: rgb(0, 192, 0);
+    text-decoration: none;
+    font-size: large;
+    transition: 0.5s all ease;
+}
+.platzi a:hover {
+    color: rgb(0, 156, 0);
+}
