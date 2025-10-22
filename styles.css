@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css');
 @import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css');
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css');
 .space {
   height: 1px;
   background-color: rgba(173, 173, 173, 0.199);
@@ -22,6 +23,11 @@ body {
   background-color: #1F2937;
   font-family: "Montserrat", sans-serif;
 }
+
+p {
+    font-size: 1.1rem;
+}
+
 
 .container {
   height: auto;
@@ -66,8 +72,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 164px;
-  height: 156px;
+  width: 180px;
+  height: 178px;
 }
 
 .img {
@@ -131,6 +137,7 @@ body {
   justify-content: space-around;
   align-items: center;
   cursor: pointer;
+  font-size: 16px;
 }
 
 .perfil_text button:hover {
@@ -231,4 +238,205 @@ body {
 }
 .platzi a:hover {
     color: rgb(0, 156, 0);
+}
+
+.social_media {
+    width: 100%;
+    color: whitesmoke;
+    margin-bottom: 200px;
+    
+}
+
+.social_tittle {
+    margin: 0;
+}
+
+.social_link {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.social_link a {
+  margin: 0 10px;
+  color: rgb(175, 175, 175);
+  text-decoration: none;
+  padding: 8px 20px;
+  border: 2px solid rgb(175, 175, 175);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s ease;
+  gap: 8px;
+}
+
+/* Hover: sube el gradiente desde abajo hacia arriba */
+.social_link a:hover::before {
+  transform: translateY(-100%);
+}
+
+/* Texto y icono por encima */
+.social_link a i,
+.social_link a span {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+/* Levanta icono y texto al hover */
+.social_link a:hover i,
+.social_link a:hover span {
+  transform: translateY(-3px);
+  color: #fff; /* opcional: cambia color al subir */
+}
+
+/* Cambia borde al hover */
+.social_link a:hover {
+  border-color: #fff;
+}
+
+
+#icon_instagram, #icon_whatsapp, #icon_github {
+  margin-top: 4px;
+  margin-right: 6px;
+}
+
+.proyects {
+  width: 100%;
+  color: whitesmoke;
+}
+
+.proyects_card {
+  margin-top: -10px;
+  height: 280px;
+  width: 100%;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.proyects_card_img {
+  border: 2px solid whitesmoke;
+  height: 240px;
+  width: 360px;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 4px;
+}
+
+.proyects_card_text {
+  width: 360px;
+}
+
+.proyects_card_text h1 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.proyects_card_text .tecnologias a img {
+  height: 30px;
+  width: 30px;
+  margin: 2px 6px 2px 0px;
+  transition: 0.5s all ease;
+  border: 4px solid #1F2937;
+}
+
+.proyects_card_text .tecnologias a img:hover {
+  transform: scale(1.1) translateY(-3px);
+}
+
+.proyects_card_img_img {
+  background-image: url(./back.png);
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.proyects_card_text_button {
+  height: 42px;
+  padding: 6px 20px;
+  margin-top: 2px;
+  background-color: #00586e;
+  border: 0;
+  color: whitesmoke;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  transition: 0.5s all ease;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.proyects_card_text_button:hover {
+  background-color: #003542;
+  transform: translateY(-2px);
+}
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  .social_media .social_link {
+    justify-content: center; /* centra los iconos */
+    flex-wrap: wrap; /* permite que los iconos bajen a la siguiente línea */
+    gap: 10px; /* separa los iconos */
+  }
+
+  .proyects_card {
+    flex-direction: column; /* apila la imagen y el texto */
+    height: auto;
+    text-align: center;
+  }
+
+  .proyects_card_img, .proyects_card_text {
+    width: 90%; /* se ajusta al contenedor */
+    margin: 10px 0;
+  }
+
+  .proyects_card_text h1 {
+    font-size: 1.8rem;
+  }
+
+  .proyects_card_text .tecnologias a img {
+    height: 25px;
+    width: 25px;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  .social_media {
+    margin-bottom: 100px; /* reduce el espacio inferior */
+  }
+
+  .social_media .social_link a {
+    padding: 6px 12px;
+    font-size: 1rem;
+  }
+
+  .proyects_card_img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .proyects_card_text h1 {
+    font-size: 1.4rem;
+  }
+
+  .proyects_card_text .tecnologias a img {
+    height: 20px;
+    width: 20px;
+  }
+
+  .proyects_card_text_button {
+    font-size: 0.9rem;
+    padding: 6px 16px;
+  }
 }
